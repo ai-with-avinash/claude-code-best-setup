@@ -1,0 +1,15 @@
+Context:
+Existing project.
+
+Objective:
+Build feature: $1
+
+Constraints:
+- Use ./scripts/*
+- Avoid unnecessary dependencies
+
+Expected Output:
+1. Approach
+2. Options with tradeoffs
+3. Implementation
+4. Risks

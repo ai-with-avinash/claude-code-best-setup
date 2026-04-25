@@ -1,0 +1,15 @@
+Context:
+Review this code.
+
+Objective:
+Identify real issues.
+
+Constraints:
+- Ignore style
+- Focus on correctness and performance
+
+Expected Output:
+1. Critical issues
+2. Edge cases
+3. Performance concerns
+4. Improvements

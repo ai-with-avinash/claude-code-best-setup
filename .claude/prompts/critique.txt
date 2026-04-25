@@ -1,0 +1,9 @@
+Critique your previous answer.
+
+Focus on:
+- incorrect assumptions
+- missed edge cases
+- over-engineering
+- simpler alternatives
+
+Provide revised recommendation if needed.

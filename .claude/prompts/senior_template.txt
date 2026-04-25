@@ -1,0 +1,26 @@
+Context:
+- System/project:
+- Relevant code/config:
+
+Objective:
+
+Scope:
+- Focus on:
+- Ignore:
+
+Constraints:
+- Do not assume missing details; say "unknown"
+- Use ./scripts/*
+- Avoid unnecessary dependencies
+
+Expected Output:
+1. Understanding
+2. Facts vs Assumptions
+3. Analysis
+4. Options (2–3 with tradeoffs)
+5. Recommendation
+6. Implementation Plan
+7. Edge Cases
+8. Risks
+9. Verification
+10. Confidence

@@ -1,0 +1,15 @@
+Context:
+Tests are failing.
+
+Objective:
+Find root cause and fix.
+
+Constraints:
+- Use ./scripts/*
+- No new dependencies
+
+Expected Output:
+1. Failing test
+2. Root cause
+3. Fix
+4. Why it works
